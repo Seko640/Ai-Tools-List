@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Income Finder — Best AI Tools to Earn Online</title>
+  <meta name="description" content="Browse hand-picked AI tools for writing, design, video and automation. Replace referral links to monetize. 100% free site." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    :root{
+      --bg:#0b1020;--bg2:#0e1328;--card:#121938;--text:#e6e9f2;--muted:#a9b0c4;
+      --brand:#9b87f5;--ok:#34d399;--warn:#f59e0b;--border:rgba(255,255,255,.08)
+    }
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(80% 50% at 50% 0%,rgba(155,135,245,.25),transparent 70%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:20px}
+    .nav{position:sticky;top:0;backdrop-filter:blur(8px);background:rgba(14,19,40,.6);border-bottom:1px solid var(--border);z-index:10}
+    .navrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px}
+    .brand{display:flex;align-items:center;gap:8px;font-weight:600}
+    .chip{padding:2px 8px;border-radius:999px;border:1px solid var(--border);font-size:12px;color:var(--muted)}
+    h1{font-size:clamp(28px,4.5vw,48px);line-height:1.1;margin:24px 0 8px}
+    p.lead{color:var(--muted);max-width:800px;margin:0 0 16px}
+    .controls{display:grid;grid-template-columns:1fr 160px 160px;gap:10px;margin:18px 0}
+    input,select,button{background:var(--bg2);border:1px solid var(--border);color:var(--text);padding:12px 12px;border-radius:14px;outline:none}
+    button.primary{background:var(--brand);border:none;color:#0b1020;font-weight:600}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+    .tab{border:1px solid var(--border);padding:8px 12px;border-radius:999px;color:var(--muted);cursor:pointer}
+    .tab.active{background:var(--bg2);color:#fff;border-color:var(--brand)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.02),transparent),var(--card);border:1px solid var(--border);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+    .row{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+    .status{font-size:12px;border-radius:999px;padding:2px 8px;border:1px solid var(--border)}
+    .status.free{background:rgba(52,211,153,.15);color:#b7f7de}
+    .status.freemium{background:rgba(155,135,245,.15);color:#dcd4ff}
+    .status.paid{background:rgba(245,158,11,.15);color:#ffe6b3}
+    .muted{color:var(--muted);font-size:13px}
+    .btns{display:flex;gap:8px;margin-top:6px}
+    .btn{flex:1;text-align:center;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--bg2)}
+    .btn.ref{background:var(--brand);border:none;color:#0b1020;font-weight:600}
+    .section{margin:40px 0 10px}
+    footer{border-top:1px solid var(--border);margin-top:36px;padding:18px 0;color:var(--muted);font-size:14px}
+    @media (max-width:720px){.controls{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="navrow wrap">
+      <div class="brand">✨ AI Income Finder <span class="chip">Free</span></div>
+      <div class="muted">How it earns • Submit a tool</div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header>
+      <h1>Find <span style="color:var(--brand)">AI tools</span> that help you earn online</h1>
+      <p class="lead">Browse hand-picked apps for writing, design, video, automation and more. Replace the referral links to monetize. Start with 5 tools, then add 2–3 daily.</p>
+
+      <div class="controls">
+        <input id="q" placeholder="Search tools (e.g. voice, thumbnail, automation)" />
+        <select id="sort">
+          <option value="rating-desc">Top rated</option>
+          <option value="alpha-asc">A → Z</option>
+          <option value="alpha-desc">Z → A</option>
+        </select>
+        <select id="category">
+          <option>All</option>
+          <option>Writing</option>
+          <option>Design</option>
+          <option>Video & Audio</option>
+          <option>Automation</option>
+          <option>Productivity</option>
+          <option>Web</option>
+          <option>Marketing</option>
+        </select>
+      </div>
+
+      <div class="tabs" id="tabs"></div>
+    </header>
+
+    <section class="grid" id="grid"></section>
+
+    <section class="section" id="how">
+      <h2>How this site makes money</h2>
+      <ul>
+        <li>✅ <b>Affiliate links:</b> When visitors sign up or buy via “Visit (ref)”, you may earn a commission.</li>
+        <li>✅ <b>Email list (later):</b> Use MailerLite free tier to collect subscribers and recommend tools.</li>
+        <li>✅ <b>Sponsored placements (later):</b> Offer featured spots when you have traffic.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="submit">
+      <h2>Submit a tool</h2>
+      <p class="muted">Create a free form (Google Forms / Tally.so) and link it here.</p>
+      <p><a class="btn" href="https://tally.so/" target="_blank" rel="noopener">Create a free form</a></p>
+    </section>
+
+    <footer>
+      © <span id="year"></span> AI Income Finder · Contact: <a href="mailto:hello@yourbrand.com">hello@yourbrand.com</a>
+    </footer>
+  </main>
+
+  <script>
+    // ========== EDIT THESE TOOLS ==========
+    // Replace 'ref' with YOUR affiliate/referral link. Keep 'url' as the normal homepage.
+    const TOOLS = [
+      { name: "ChatGPT", category: "Writing", status: "Freemium", rating: 5, url: "https://chat.openai.com", ref: "https://example.com/?ref=YOURCODE", desc: "General AI assistant for writing, coding, and research." },
+      { name: "Claude", category: "Writing", status: "Freemium", rating: 5, url: "https://claude.ai", ref: "https://example.com/?ref=YOURCODE", desc: "Long-context writing and analysis with strong accuracy." },
+      { name: "Canva", category: "Design", status: "Freemium", rating: 4, url: "https://www.canva.com", ref: "https://example.com/?ref=YOURCODE", desc: "Fast social posts, thumbnails and brand kits with AI." },
+      { name: "Leonardo AI", category: "Design", status: "Freemium", rating: 4, url: "https://leonardo.ai", ref: "https://example.com/?ref=YOURCODE", desc: "Image generation for art, game assets and ads." },
+      { name: "CapCut", category: "Video & Audio", status: "Freemium", rating: 4, url: "https://www.capcut.com", ref: "https://example.com/?ref=YOURCODE", desc: "Templates + AI editing for Shorts, TikToks and Reels." },
+      { name: "ElevenLabs", category: "Video & Audio", status: "Paid", rating: 5, url: "https://elevenlabs.io", ref: "https://example.com/?ref=YOURCODE", desc: "Realistic voice cloning and voiceovers for content." },
+      { name: "Zapier", category: "Automation", status: "Freemium", rating: 4, url: "https://zapier.com", ref: "https://example.com/?ref=YOURCODE", desc: "Automate tasks between apps; add AI steps to workflows." },
+      { name: "Make.com", category: "Automation", status: "Freemium", rating: 4, url: "https://www.make.com", ref: "https://example.com/?ref=YOURCODE", desc: "Visual automation builder with AI modules." },
+      { name: "Framer", category: "Web", status: "Freemium", rating: 4, url: "https://www.framer.com", ref: "https://example.com/?ref=YOURCODE", desc: "No-code websites; great for landing pages and SEO." },
+      { name: "Mailerlite", category: "Marketing", status: "Freemium", rating: 4, url: "https://www.mailerlite.com", ref: "https://example.com/?ref=YOURCODE", desc: "Email list builder with landing pages and automations." }
+    ];
+
+    // ====== BASIC INTERFACE ======
+    const CATS = ["All","Writing","Design","Video & Audio","Automation","Productivity","Web","Marketing"];
+    const grid = document.getElementById("grid");
+    const q = document.getElementById("q");
+    const sortSel = document.getElementById("sort");
+    const catSel = document.getElementById("category");
+    const tabsEl = document.getElementById("tabs");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Tabs (quick filters)
+    CATS.forEach(c=>{
+      const t=document.createElement("button");
+      t.className="tab"+(c==="All"?" active":"");
+      t.textContent=c;
+      t.onclick=()=>{catSel.value=c; setActiveTab(c); render()};
+      tabsEl.appendChild(t);
+    });
+    function setActiveTab(value){
+      [...tabsEl.children].forEach(el=>el.classList.toggle("active", el.textContent===value));
+    }
+
+    function badge(status){
+      const cls = status==="Free"?"status free":status==="Paid"?"status paid":"status freemium";
+      return `<span class="${cls}">${status}</span>`;
+    }
+    function stars(n){ return "★".repeat(n) + "<span class='muted'>"+ "★".repeat(5-n) +"</span>"; }
+
+    function render(){
+      const term = q.value.trim().toLowerCase();
+      const cat = catSel.value;
+      let items = TOOLS.filter(t=>{
+        const okCat = (cat==="All" || t.category===cat);
+        const okText = !term || t.name.toLowerCase().includes(term) || t.desc.toLowerCase().includes(term);
+        return okCat && okText;
+      });
+
+      const sort = sortSel.value;
+      items.sort((a,b)=>{
+        if(sort==="rating-desc") return b.rating-a.rating;
+        if(sort==="alpha-asc") return a.name.localeCompare(b.name);
+        if(sort==="alpha-desc") return b.name.localeCompare(a.name);
+        return 0;
+      });
+
+      grid.innerHTML = items.map(t=>`
+        <article class="card">
+          <div class="row">
+            <h3 style="margin:0">${t.name}</h3>
+            ${badge(t.status)}
+          </div>
+          <div class="row">
+            <div class="muted">${t.category}</div>
+            <div title="${t.rating} of 5">${stars(t.rating)}</div>
+          </div>
+          <p class="muted" style="min-height:40px">${t.desc}</p>
+          <div class="btns">
+            <a class="btn ref" href="${t.ref}" target="_blank" rel="noopener">Visit (ref)</a>
+            <a class="btn" href="${t.url}" target="_blank" rel="noopener">Homepage</a>
+          </div>
+          <div class="muted" style="font-size:11px;margin-top:6px">Replace “Visit (ref)” with your affiliate URL to earn.</div>
+        </article>
+      `).join("");
+
+      setActiveTab(cat);
+    }
+
+    q.oninput = render;
+    sortSel.onchange = render;
+    catSel.onchange = render;
+
+    render();
+  </script>
+</body>
+</html>
